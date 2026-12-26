@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nabil Cahya</h1>
-<h3 align="center">A passionate developer & learner</h3>
+<h3 align="center">A passionate fullstack developer & learner</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=nabilcahya&label=Profile%20views&color=0e75b6&style=flat" alt="nabilcahya" />
@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **programming and web/mobile development**
 - 👨‍💻 All of my projects are available at **[https://github.com/nabilcahya?tab=repositories](https://github.com/nabilcahya?tab=repositories)**
-- 📫 How to reach me **emailkamu@gmail.com**
+- 📫 How to reach me **nabilcahya70**
 - ⚡ Fun fact **Still learning, one bug at a time.**
 
 <h3 align="left">Connect with me:</h3>
@@ -91,11 +91,14 @@
   </a>
 </p>
 
-<h3 align="left">GitHub Activity:</h3>
+<h3 align="left">GitHub Stats & Activity:</h3>
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nabilcahya&theme=dark" alt="github streak" />
+</p>
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nabilcahya&theme=tokyo-night" alt="activity graph" />
+</p>
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nabilcahya&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
   <img src="https://github-readme-stats.vercel.app/api?username=nabilcahya&show_icons=true&locale=en&theme=tokyonight" alt="github stats" />
-</p>
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nabilcahya&theme=dark" alt="github streak" />
 </p>
