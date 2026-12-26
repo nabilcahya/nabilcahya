@@ -90,3 +90,12 @@
     <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
   </a>
 </p>
+
+<h3 align="left">GitHub Activity:</h3>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nabilcahya&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nabilcahya&show_icons=true&locale=en&theme=tokyonight" alt="github stats" />
+</p>
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nabilcahya&theme=dark" alt="github streak" />
+</p>
