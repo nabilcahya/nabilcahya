@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **programming and web/mobile development**
 - 👨‍💻 All of my projects are available at **[https://github.com/nabilcahya?tab=repositories](https://github.com/nabilcahya?tab=repositories)**
-- 📫 How to reach me **nabilcahya70**
+- 📫 How to reach me **emailkamu@gmail.com**
 - ⚡ Fun fact **Still learning, one bug at a time.**
 
 <h3 align="left">Connect with me:</h3>
@@ -22,7 +22,7 @@
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="whatsapp" height="30" width="40" />
   </a>
   <a href="https://www.tiktok.com/@username-tiktok-kamu" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/tiktok.svg" alt="tiktok" height="30" width="40" />
+    <img align="center" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/tiktok.svg" alt="tiktok" height="30" width="30" />
   </a>
 </p>
 
@@ -91,14 +91,11 @@
   </a>
 </p>
 
-<h3 align="left">GitHub Stats & Activity:</h3>
+<h3 align="left">GitHub Streak & Badges:</h3>
 <p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nabilcahya&theme=dark" alt="github streak" />
 </p>
 <p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nabilcahya&theme=tokyo-night" alt="activity graph" />
-</p>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nabilcahya&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=nabilcahya&show_icons=true&locale=en&theme=tokyonight" alt="github stats" />
+  <img src="https://img.shields.io/badge/Focus-Web%20%26%20Mobile%20Dev-0e75b6?style=for-the-badge" alt="focus" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Learn-2ea44f?style=for-the-badge" alt="status" />
 </p>
