@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **programming and web/mobile development**
 - 👨‍💻 All of my projects are available at **[https://github.com/nabilcahya?tab=repositories](https://github.com/nabilcahya?tab=repositories)**
-- 📫 How to reach me **emailkamu@gmail.com**
+- 📫 How to reach me **nabilcahya70@gmail.com**
 - ⚡ Fun fact **Still learning, one bug at a time.**
 
 <h3 align="left">Connect with me:</h3>
