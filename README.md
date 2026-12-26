@@ -7,8 +7,8 @@
 
 - 🌱 I’m currently learning **programming and web development**
 - 👨‍💻 All of my projects are available at **[https://github.com/nabilcahya?tab=repositories](https://github.com/nabilcahya?tab=repositories)**
-- 📫 How to reach me **emailkamu@gmail.com**
-- ⚡ Fun fact **Tulis fakta menarik tentang kamu di sini**
+- 📫 How to reach me **nabilcahya70**
+- ⚡ Fun fact **Powered by curiosity and late-night ideas**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
