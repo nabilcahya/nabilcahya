@@ -18,7 +18,7 @@
   <a href="https://instagram.com/username-ig-kamu" target="_blank" rel="noreferrer">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" />
   </a>
-  <a href="https://wa.me/6281234567890" target="_blank" rel="noreferrer">
+  <a href="https://wa.me/089501651990" target="_blank" rel="noreferrer">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="whatsapp" height="30" width="40" />
   </a>
   <a href="https://www.tiktok.com/@username-tiktok-kamu" target="_blank" rel="noreferrer">
