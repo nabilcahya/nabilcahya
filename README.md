@@ -5,15 +5,15 @@
   <img src="https://komarev.com/ghpvc/?username=nabilcahya&label=Profile%20views&color=0e75b6&style=flat" alt="nabilcahya" />
 </p>
 
-- 🌱 I’m currently learning **programming and web/mobile development**
-- 👨‍💻 All of my projects are available at **[https://github.com/nabilcahya?tab=repositories](https://github.com/nabilcahya?tab=repositories)**
-- 📫 How to reach me **nabilcahya70@gmail.com**
-- ⚡ Fun fact **Still learning, one bug at a time.**
+-  I’m currently learning **programming and web/mobile development**
+-  All of my projects are available at **[https://github.com/nabilcahya?tab=repositories](https://github.com/nabilcahya?tab=repositories)**
+-  How to reach me **nabilcahya70@gmail.com**
+-  Fun fact **Still learning, one bug at a time.**
 
-<h3 align="left">🚀 Featured Projects:</h3>
+<h3 align="left"> Featured Projects:</h3>
 
-- 🛍️ **Cana Lumiere**, e-commerce skincare, makeup & parfum: [Live Demo](https://cana-lumiere.vercel.app/)
-- 🪟 **96 Aluminium Kaca**, website company profile & katalog: [Live Demo](https://96aluminiumkaca.com/) · [Source Code](https://github.com/nabilcahya/96aluminiumkaca.com)
+-  **Cana Lumiere**, e-commerce skincare, makeup & parfum: [Live Demo](https://cana-lumiere.vercel.app/)
+-  **96 Aluminium Kaca**, website company profile & katalog: [Live Demo](https://96aluminiumkaca.com/) · [Source Code](https://github.com/nabilcahya/96aluminiumkaca.com)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
